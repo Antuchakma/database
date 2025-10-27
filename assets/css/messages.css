@@ -1,0 +1,110 @@
+/* Add these styles to your existing style.css */
+
+/* Chat styles */
+.chat-area {
+    height: calc(100vh - 300px);
+    min-height: 400px;
+    overflow-y: auto;
+}
+
+.conversations-list {
+    max-height: calc(100vh - 300px);
+    overflow-y: auto;
+}
+
+.message {
+    display: flex;
+    margin-bottom: 1rem;
+    max-width: 80%;
+}
+
+.message-sent {
+    margin-left: auto;
+}
+
+.message-content {
+    padding: 0.75rem 1rem;
+    border-radius: 1rem;
+    position: relative;
+}
+
+.message-sent .message-content {
+    background-color: #0d6efd;
+    color: white;
+    border-bottom-right-radius: 0.25rem;
+}
+
+.message-received .message-content {
+    background-color: #f8f9fa;
+    border-bottom-left-radius: 0.25rem;
+}
+
+.message-text {
+    margin-bottom: 0.25rem;
+    word-wrap: break-word;
+}
+
+.message-time {
+    font-size: 0.75rem;
+    opacity: 0.8;
+}
+
+.message-sent .message-time {
+    text-align: right;
+}
+
+/* Avatar styles */
+.avatar-circle {
+    width: 48px;
+    height: 48px;
+    background-color: #0d6efd;
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.avatar-circle-sm {
+    width: 32px;
+    height: 32px;
+    background-color: #0d6efd;
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* Message form */
+.message-form {
+    position: relative;
+}
+
+.message-form .form-control {
+    border-radius: 1.5rem;
+    padding-right: 100px;
+}
+
+.message-form .btn {
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    border-radius: 0 1.5rem 1.5rem 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .chat-area {
+        height: calc(100vh - 400px);
+    }
+    
+    .message {
+        max-width: 90%;
+    }
+}
